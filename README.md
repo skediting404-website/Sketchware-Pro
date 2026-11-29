@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/Sketchware-Pro.png" style="width: 30%;" />
+  <img src="png/https://i.ibb.co/Fk7Vh40y/Sketchware-Pro.png" style="width: 30%;" />
 </p>
 
 # Sketchware Pro
