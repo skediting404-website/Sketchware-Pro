@@ -3,11 +3,10 @@
 </p>
 
 # Sketchware Pro
-[![GitHub contributors](https://img.shields.io/github/contributors/Sketchware-Pro/Sketchware-Pro)](https://github.com/Sketchware-Pro/Sketchware-Pro/graphs/contributors)
-[![GitHub last commit](https://img.shields.io/github/last-commit/Sketchware-Pro/Sketchware-Pro)](https://github.com/Sketchware-Pro/Sketchware-Pro/commits/)
-[![Discord server stats](https://img.shields.io/discord/790686719753846785)](http://discord.gg/kq39yhT4rX)
-[![Total downloads](https://img.shields.io/github/downloads/Sketchware-Pro/Sketchware-Pro/total)](https://github.com/Sketchware-Pro/Sketchware-Pro/releases)
-[![Repository Size](https://img.shields.io/github/repo-size/Sketchware-Pro/Sketchware-Pro)](https://github.com/skediting404-website/Sketchware-Pro/releases/download/Release/app-release.apk)
+[![GitHub contributors](https://img.shields.io/github/skediting404-website/Sketchware-Pro)](https://github.com/skediting404-website/Sketchware-Pro)
+[![GitHub last commit](https://img.shields.io/github/skediting404-website/Sketchware-Pro)](https://github.com/skediting404-website/Sketchware-Pro)
+[![Total downloads](https://img.shields.io/github/skediting404-website/Sketchware-Pro)](https://github.com/Sketchware-Pro/Sketchware-Pro/releases)
+[![Repository Size](https://img.shields.io/github/skediting404-website/Sketchware-Pro)](https://github.com/skediting404-website/Sketchware-Pro/releases/download/Release/app-release.apk)
 
 Welcome to Sketchware Pro! Here you'll find the source code of many classes in Sketchware Pro and, most importantly, the place to contribute to Sketchware Pro.
 
@@ -78,7 +77,7 @@ Thank you for contributing to Sketchware Pro! Your contributions help keep Sketc
 
 Want to chat with us, discuss changes, or just hang out? We have a Discord server just for that.
 
-[![Join our Discord server!](https://img.shields.io/discord/790686719753846785?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/kq39yhT4rX)
+[![Join our SK App Dev Store!](https://img.shields.io/skediting404-website/Sketchware-Pro)(https://skappstore.page.gd/)
 
 ## Disclaimer
 
@@ -86,4 +85,5 @@ This mod was not created for any harmful purposes, such as harming Sketchware; q
 
 We do NOT permit publishing Sketchware Pro as it is, or with modifications, on Play Store or on any other app store. Keep in mind that this project is still a mod. Unauthorized modding of apps is considered illegal and we discourage such behavior.
 
-We love Sketchware very much and are grateful to Sketchware's developers for creating such an amazing app. However, we haven't received updates for a long time. That's why we decided to keep Sketchware alive by creating this mod, and it's completely free. We don't demand any money Sketchware Pro 👑 Download URL- https://github.com/skediting404-website/Sketchware-Pro/releases/download/Release/app-release.apk Developer:- SK Developer ❤️:)
+We love Sketchware very much and are grateful to Sketchware's developers for creating such an amazing app. However, we haven't received updates for a long time. That's why we decided to keep Sketchware alive by creating this mod, and it's completely free. We don't demand any money Sketchware Pro 👑 Download URL- https://github.com/skediting404-website/Sketchware-Pro/releases/download/Release/app-release.apk •Developer:- SK Developer ❤️
+VISIT SK APP STORE FOR APP & GAMES DOWNLOAD 🆓:- https://skappstore.page.gd/:)
